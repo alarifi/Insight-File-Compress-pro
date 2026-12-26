@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/logo.png" alt="Insight File Compress Pro Logo" width="128" height="128" />
+  <img src="assets/app.ico" alt="Insight File Compress Pro Icon" width="128" height="128" />
   <h1>Insight File Compress Pro</h1>
   <p><strong>Next-Generation Dual-Engine File Optimizer &amp; Universal Archiver for Windows</strong></p>
 
