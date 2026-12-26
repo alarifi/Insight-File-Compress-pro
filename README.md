@@ -4,23 +4,18 @@
   <p><strong>Next-Generation Dual-Engine File Optimizer &amp; Universal Archiver for Windows</strong></p>
 
   <p>
-    <a href="https://software.insight-ye.com/">
-      <img src="https://img.shields.io/badge/Download-Latest%20Setup-00F5D4?style=for-the-badge&logo=windows&logoColor=0A0A16" alt="Download Latest Setup" />
-    </a>
-    <a href="https://github.com/InsightSoftwareHub/Insight-File-Compress-Pro/releases">
-      <img src="https://img.shields.io/github/v/release/InsightSoftwareHub/Insight-File-Compress-Pro?style=for-the-badge&color=8A2BE2&label=Release" alt="Latest Release" />
-    </a>
+    <img src="https://img.shields.io/badge/Version-1.0.0-8A2BE2?style=for-the-badge" alt="Version 1.0.0" />
     <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(x64)-1E293B?style=for-the-badge" alt="Platform Windows x64" />
-    <a href="https://github.com/InsightSoftwareHub/Insight-File-Compress-Pro/stargazers">
-      <img src="https://img.shields.io/github/stars/InsightSoftwareHub/Insight-File-Compress-Pro?style=for-the-badge&color=FFD166" alt="GitHub Stars" />
+    <a href="https://github.com/alarifi/Insight-File-Compress-pro/stargazers">
+      <img src="https://img.shields.io/github/stars/alarifi/Insight-File-Compress-pro?style=for-the-badge&color=FFD166" alt="GitHub Stars" />
     </a>
   </p>
 
   <p>
-    <a href="https://software.insight-ye.com/">Official Website</a> •
     <a href="#-why-insight-file-compress-pro">Why Insight Pro?</a> •
     <a href="#-screenshots">Screenshots</a> •
     <a href="#-benchmarks">Compression Benchmarks</a> •
+    <a href="#-releases--installation">Releases</a> •
     <a href="#-support--feedback">Feedback &amp; Stars ⭐</a>
   </p>
 </div>
@@ -100,13 +95,10 @@ Right-click any file, folder, or archive in Windows Explorer:
 
 ---
 
-## 📥 Download & Installation
+## 📦 Releases & Installation
 
-1. Download the latest **64-bit Windows Installer (`Insight_File_Compress_Pro_Setup.exe`)** from:
-   * 🌐 **[Official Website — software.insight-ye.com](https://software.insight-ye.com/)**
-   * 📦 **[GitHub Releases](https://github.com/InsightSoftwareHub/Insight-File-Compress-Pro/releases)**
+1. Official compiled builds are distributed exclusively through **GitHub Releases**.
 2. Run the installer and keep **"Add right-click menu: Compress with Insight Compressor"** checked for instant Windows Explorer integration.
-3. Built-in **Multi-Source Auto-Updater** keeps you current from both `software.insight-ye.com` and GitHub.
 
 ---
 
@@ -115,8 +107,8 @@ Right-click any file, folder, or archive in Windows Explorer:
 If **Insight File Compress Pro** saved your disk space or sped up your workflow:
 
 1. **Give us a Star ⭐** at the top-right of this repository—it helps thousands of users discover the project!
-2. **Share Your Feedback:** Open an [Issue](https://github.com/InsightSoftwareHub/Insight-File-Compress-Pro/issues) to request new formats, report bugs, or suggest features.
-3. **Follow Our Software Hub:** [InsightSoftwareHub](https://github.com/InsightSoftwareHub) • [@alarifi](https://github.com/alarifi) • [software.insight-ye.com](https://software.insight-ye.com/)
+2. **Share Your Feedback:** Open an [Issue](https://github.com/alarifi/Insight-File-Compress-pro/issues) to request new formats, report bugs, or suggest features.
+3. **Follow Our Projects:** [@alarifi](https://github.com/alarifi)
 
 <div align="center">
   <sub>Built with ❤️ by <strong>Insight Software</strong></sub>
